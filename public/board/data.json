@@ -1444,6 +1444,23 @@
         "hp",
         "critResist"
       ]
+    },
+    "歐泊": {
+      "layer1": [
+        "hp",
+        "crit"
+      ],
+      "layer2": [
+        "defense",
+        "crit",
+        "critResist"
+      ],
+      "layer3": [
+        "attack",
+        "defense",
+        "hp",
+        "crit"
+      ]
     }
   },
   "boardConfig": {
